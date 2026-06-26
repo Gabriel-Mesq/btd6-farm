@@ -1,0 +1,458 @@
+[
+  {
+    "type": "key_press",
+    "key": "f",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.1
+  },
+  {
+    "type": "key_release",
+    "key": "f",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.1
+  },
+  {
+    "type": "mouse_click",
+    "x": 2083,
+    "y": 649,
+    "button": "left",
+    "pressed": true,
+    "delay": 0.1
+  },
+  {
+    "type": "mouse_click",
+    "x": 2083,
+    "y": 649,
+    "button": "left",
+    "pressed": false,
+    "delay": 0.1
+  },
+  {
+    "type": "mouse_click",
+    "x": 2083,
+    "y": 649,
+    "button": "left",
+    "pressed": true,
+    "delay": 1.7320387363433838
+  },
+  {
+    "type": "mouse_click",
+    "x": 2083,
+    "y": 649,
+    "button": "left",
+    "pressed": false,
+    "delay": 0.09605884552001953
+  },
+  {
+    "type": "key_press",
+    "key": ",",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 4.891967296600342
+  },
+  {
+    "type": "key_release",
+    "key": ",",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.11592507362365723
+  },
+  {
+    "type": "key_press",
+    "key": ",",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.40015673637390137
+  },
+  {
+    "type": "key_release",
+    "key": ",",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.1018059253692627
+  },
+  {
+    "type": "key_press",
+    "key": ",",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.4562060832977295
+  },
+  {
+    "type": "key_release",
+    "key": ",",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.14196157455444336
+  },
+  {
+    "type": "key_press",
+    "key": ",",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.4859926700592041
+  },
+  {
+    "type": "key_release",
+    "key": ",",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.09795284271240234
+  },
+  {
+    "type": "key_press",
+    "key": ".",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 20.806041717529297
+  },
+  {
+    "type": "key_release",
+    "key": ".",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.1489241123199463
+  },
+  {
+    "type": "key_press",
+    "key": ".",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.18396759033203125
+  },
+  {
+    "type": "key_release",
+    "key": ".",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.14110231399536133
+  },
+  {
+    "type": "key_press",
+    "key": "z",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 4.91580057144165
+  },
+  {
+    "type": "key_release",
+    "key": "z",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.11804723739624023
+  },
+  {
+    "type": "mouse_click",
+    "x": 2079,
+    "y": 748,
+    "button": "left",
+    "pressed": true,
+    "delay": 2.6256988048553467
+  },
+  {
+    "type": "mouse_click",
+    "x": 2079,
+    "y": 748,
+    "button": "left",
+    "pressed": false,
+    "delay": 0.11350893974304199
+  },
+  {
+    "type": "mouse_click",
+    "x": 2079,
+    "y": 748,
+    "button": "left",
+    "pressed": true,
+    "delay": 0.38012170791625977
+  },
+  {
+    "type": "mouse_click",
+    "x": 2079,
+    "y": 748,
+    "button": "left",
+    "pressed": false,
+    "delay": 0.09798216819763184
+  },
+  {
+    "type": "key_press",
+    "key": ",",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 20.528956413269043
+  },
+  {
+    "type": "key_release",
+    "key": ",",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.0887916088104248
+  },
+  {
+    "type": "key_press",
+    "key": ",",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.844186544418335
+  },
+  {
+    "type": "key_release",
+    "key": ",",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.1448664665222168
+  },
+  {
+    "type": "key_press",
+    "key": ".",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 1.430983304977417
+  },
+  {
+    "type": "key_release",
+    "key": ".",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.12907814979553223
+  },
+  {
+    "type": "key_press",
+    "key": ".",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.2910456657409668
+  },
+  {
+    "type": "key_release",
+    "key": ".",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.10594320297241211
+  },
+  {
+    "type": "key_press",
+    "key": ".",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.4540376663208008
+  },
+  {
+    "type": "key_release",
+    "key": ".",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.10886597633361816
+  },
+  {
+    "type": "key_press",
+    "key": "z",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 2.517049551010132
+  },
+  {
+    "type": "key_release",
+    "key": "z",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.10694599151611328
+  },
+  {
+    "type": "mouse_click",
+    "x": 2113,
+    "y": 850,
+    "button": "left",
+    "pressed": true,
+    "delay": 0.8289365768432617
+  },
+  {
+    "type": "mouse_click",
+    "x": 2113,
+    "y": 850,
+    "button": "left",
+    "pressed": false,
+    "delay": 0.18301177024841309
+  },
+  {
+    "type": "mouse_click",
+    "x": 2113,
+    "y": 850,
+    "button": "left",
+    "pressed": true,
+    "delay": 0.47819972038269043
+  },
+  {
+    "type": "mouse_click",
+    "x": 2113,
+    "y": 850,
+    "button": "left",
+    "pressed": false,
+    "delay": 0.0840303897857666
+  },
+  {
+    "type": "key_press",
+    "key": ";",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 4.816914796829224
+  },
+  {
+    "type": "key_release",
+    "key": ";",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.15103650093078613
+  },
+  {
+    "type": "key_press",
+    "key": ";",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.2689807415008545
+  },
+  {
+    "type": "key_release",
+    "key": ";",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.08106303215026855
+  },
+  {
+    "type": "key_press",
+    "key": ";",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.23490309715270996
+  },
+  {
+    "type": "key_release",
+    "key": ";",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.11793255805969238
+  },
+  {
+    "type": "key_press",
+    "key": ";",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.521162748336792
+  },
+  {
+    "type": "key_release",
+    "key": ";",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.11884474754333496
+  },
+  {
+    "type": "key_press",
+    "key": ".",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.1299734115600586
+  },
+  {
+    "type": "key_release",
+    "key": ".",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.10617947578430176
+  },
+  {
+    "type": "key_press",
+    "key": ".",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.24587130546569824
+  },
+  {
+    "type": "key_release",
+    "key": ".",
+    "is_special": false,
+    "is_vk": false,
+    "delay": 0.11696481704711914
+  },
+  {
+    "type": "mouse_click",
+    "x": 2280,
+    "y": 295,
+    "button": "left",
+    "pressed": true,
+    "delay": 3.5800671577453613
+  },
+  {
+    "type": "mouse_click",
+    "x": 2280,
+    "y": 295,
+    "button": "left",
+    "pressed": false,
+    "delay": 0.08663463592529297
+  },
+  {
+    "type": "mouse_click",
+    "x": 1119,
+    "y": 428,
+    "button": "left",
+    "pressed": true,
+    "delay": 1.7726821899414062
+  },
+  {
+    "type": "mouse_click",
+    "x": 1119,
+    "y": 428,
+    "button": "left",
+    "pressed": false,
+    "delay": 0.09438562393188477
+  },
+  {
+    "type": "mouse_click",
+    "x": 2466,
+    "y": 1370,
+    "button": "left",
+    "pressed": true,
+    "delay": 2.377286195755005
+  },
+  {
+    "type": "mouse_click",
+    "x": 2466,
+    "y": 1370,
+    "button": "left",
+    "pressed": false,
+    "delay": 0.08874368667602539
+  },
+  {
+    "type": "mouse_click",
+    "x": 2466,
+    "y": 1370,
+    "button": "left",
+    "pressed": true,
+    "delay": 1.4271352291107178
+  },
+  {
+    "type": "mouse_click",
+    "x": 2466,
+    "y": 1370,
+    "button": "left",
+    "pressed": false,
+    "delay": 0.12511801719665527
+  },
+  {
+    "type": "mouse_click",
+    "x": -775,
+    "y": 1310,
+    "button": "left",
+    "pressed": true,
+    "delay": 5.917497873306274
+  },
+  {
+    "type": "mouse_click",
+    "x": -775,
+    "y": 1310,
+    "button": "left",
+    "pressed": false,
+    "delay": 0.07570338249206543
+  }
+]
